@@ -1,4 +1,4 @@
-ommon Design System
+Common Design System
 Use this design direction in every prompt:
 Design language: premium modern SaaS + e-commerce, clean white background, soft blue primary color, dark navy text, green for savings/success, orange for discounts, subtle shadows, 12–16px rounded cards, generous spacing, excellent typography, minimal borders, professional Indian fintech/e-commerce quality, responsive web application, desktop-first with mobile-friendly behavior, WCAG-friendly contrast, realistic product images, polished UX, no clutter, no unnecessary gradients, consistent BuySmart AI branding, modern icons, clear CTA buttons.
 
